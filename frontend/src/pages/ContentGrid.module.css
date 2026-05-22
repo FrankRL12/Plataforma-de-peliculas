@@ -1,0 +1,74 @@
+.page { min-height: 100vh; display: flex; flex-direction: column; }
+
+.main {
+  flex: 1;
+  padding-top: 88px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-bottom: 60px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.pageTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.search {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 8px;
+  color: #fff;
+  padding: 9px 16px;
+  font-size: 14px;
+  width: 260px;
+}
+.search::placeholder { color: rgba(255,255,255,0.35); }
+.search:focus { border-color: #0066cc; outline: none; }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.filter {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.65);
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.filter:hover { background: rgba(255,255,255,0.12); color: #fff; }
+.filter.active { background: #0066cc; border-color: #0066cc; color: #fff; }
+.filter.liveFilter.active { background: #e53e3e; border-color: #e53e3e; }
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.empty {
+  color: rgba(255,255,255,0.4);
+  font-size: 15px;
+  text-align: center;
+  padding: 60px;
+  width: 100%;
+}

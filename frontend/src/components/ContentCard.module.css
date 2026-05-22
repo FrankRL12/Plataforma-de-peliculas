@@ -1,0 +1,105 @@
+.card {
+  cursor: pointer;
+  width: 200px;
+  flex-shrink: 0;
+  transition: transform 0.25s;
+}
+.card:hover { transform: scale(1.05); z-index: 2; }
+
+.thumb {
+  position: relative;
+  width: 200px;
+  height: 120px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #1a2940;
+}
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.3);
+  background: linear-gradient(135deg, #1a2940, #0d1a24);
+}
+
+.hover {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.card:hover .hover { opacity: 1; }
+
+.badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: rgba(255,255,255,0.9);
+  background: rgba(0,150,246,0.7);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.rating {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.playIcon {
+  font-size: 28px;
+  color: #fff;
+}
+
+.live {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: #e53e3e;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 3px 7px;
+  border-radius: 4px;
+}
+
+.info {
+  padding: 8px 4px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.year, .duration {
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+}
